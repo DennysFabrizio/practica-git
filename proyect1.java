@@ -1,18 +1,11 @@
-import java.time.LocalDateTime;
-import java.time.format.DateTimeFormatter;
-
-public class SaludoConFecha {
+    import java.time.LocalDateTime;
+    import java.time.format.DateTimeFormatter;
+    
+public class proyect1 {
     public static void main(String[] args) {
-        // Obtener fecha y hora actual
-        LocalDateTime ahora = LocalDateTime.now();
-        DateTimeFormatter formateador = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss");
-        
-        // Mostrar saludo
-        System.out.println("¡Hola, GitHub! ESTA ES UNA MODIFICACIÓN NUEVA");
-        System.out.println("Fecha y hora actual: " + ahora.format(formateador));
-        
-        // Mostrar mensaje personalizado
-        System.out.println("\nEjercicio 5 completado: ciclo add -> commit -> push");
-        System.out.println("Archivo modificado exitosamente!");
+        System.out.println("EDITADO DESDE GITHUB WEB");
+        System.out.println("Este cambio lo hice directamente en GitHub");
+        System.out.println("Ahora voy a usar git pull para traerlo a mi PC");
+        System.out.println("Fecha: " + java.time.LocalDate.now());
     }
 }
